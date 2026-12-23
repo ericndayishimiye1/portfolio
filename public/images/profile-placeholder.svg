@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 700" width="640" height="700">
+  <!-- Placeholder portrait. Replace by adding your own photo as images/profile.png -->
+  <defs>
+    <linearGradient id="fill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d5662"/>
+      <stop offset="0.5" stop-color="#3c4763"/>
+      <stop offset="1" stop-color="#7c5770"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#04c1a5"/>
+      <stop offset="0.45" stop-color="#04c1a5" stop-opacity="0.2"/>
+      <stop offset="0.6" stop-color="#cd545d" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#cd545d"/>
+    </linearGradient>
+    <radialGradient id="shade" cx="0.5" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#011a26" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#011a26" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="face" cx="0.42" cy="0.3" r="0.55">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="person" d="M20 720 C20 572 96 492 210 464 C246 455 270 440 274 410 L276 377 A112 138 0 1 1 364 377 L366 410 C370 440 394 455 430 464 C544 492 620 572 620 720 Z"/>
+    <clipPath id="clip"><use href="#person"/></clipPath>
+  </defs>
+
+  <use href="#person" fill="url(#fill)"/>
+  <g clip-path="url(#clip)">
+    <rect width="640" height="720" fill="url(#shade)"/>
+    <ellipse cx="300" cy="230" rx="120" ry="150" fill="url(#face)"/>
+    <!-- soft shadow under the chin -->
+    <ellipse cx="320" cy="420" rx="70" ry="26" fill="#011a26" opacity="0.35"/>
+    <!-- rim light: teal on the left, pink on the right -->
+    <use href="#person" fill="none" stroke="url(#rim)" stroke-width="10"/>
+  </g>
+</svg>

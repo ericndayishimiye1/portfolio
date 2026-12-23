@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ✏️ EDIT: your name and a short description (shown in Google results and browser tab) -->
+  <title>ERIC NDAYISHIMIYE | Web Developer &amp; Designer</title>
+  <meta name="description" content="Portfolio of ERIC NDAYISHIMIYE, a web developer and designer creating modern websites, web design and graphic design.">
+  <meta name="theme-color" content="#01334a">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon library (used with <svg><use href="#icon-name"></use></svg>) -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/><line x1="22" y1="10" x2="22" y2="16"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-twitter" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+    <symbol id="i-dribbble" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></symbol>
+  </svg>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- ✏️ EDIT: your name / logo text -->
+      <a href="#home" class="logo">ERIC NDAYISHIMIYE</a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="main-nav" id="primaryNav" aria-label="Main">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#service" class="nav-link">Service</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO / HOME ===================== -->
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <!-- Live clock. ✏️ EDIT: data-timezone / data-place if you move
+               (remove data-timezone to show each visitor's own time instead) -->
+          <p class="hero-clock" id="heroClock" data-timezone="America/Phoenix" data-place="Tucson, AZ" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+            <span class="hero-clock-time"></span>
+            <span class="hero-clock-meta"></span>
+          </p>
+
+          <h1 class="hero-heading">
+            <span class="hero-hello">Hello!</span>
+            <!-- ✏️ EDIT: the full sentence read by screen readers -->
+            <span class="visually-hidden">I Am ERIC NDAYISHIMIYE, a Web Developer and Designer</span>
+            <!-- ✏️ EDIT: the typing words, separated by | (the first one is shown first) -->
+            <span class="hero-iam" aria-hidden="true">I Am <span class="typed-text" data-typed="ERIC NDAYISHIMIYE|a Web Developer|a Web Designer">ERIC NDAYISHIMIYE</span><span class="typed-cursor"></span></span>
+          </h1>
+
+          <!-- ✏️ EDIT: short introduction -->
+          <p class="hero-text">I'm a Web Developer with extensive experience of over 1 year. My expertise is to create websites, web design, graphic design and much more...</p>
+
+          <a href="#portfolio" class="btn btn-outline">See Portfolio</a>
+        </div>
+      </div>
+
+      <!-- ✏️ EDIT: your photo with the background removed (images/profile-cutout.webp).
+           To show a normal photo in a frame instead, use images/profile.jpg
+           and change the class to "hero-photo hero-photo--framed". -->
+      <div class="hero-photo">
+        <img src="images/profile-cutout.webp" alt="Portrait of ERIC NDAYISHIMIYE" width="880" height="1030">
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Turning Ideas Into Beautiful Websites</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <!-- ✏️ EDIT: your story -->
+            <p class="about-lead">I'm a passionate web developer and designer who loves building websites that look great and are easy to use. For over a year I have been helping businesses and individuals turn their ideas into fast, modern and responsive websites.</p>
+            <p>I enjoy every step of the process, from the first sketch and design to clean code and launch day. When I'm not coding, I'm learning new tools, exploring design trends and sharing what I learn.</p>
+
+            <!-- ✏️ EDIT: your education -->
+            <h3 class="about-subtitle">Education</h3>
+            <ul class="edu-list">
+              <li class="edu-item">
+                <span class="edu-icon"><svg class="icon" aria-hidden="true"><use href="#i-graduation"></use></svg></span>
+                <div>
+                  <span class="edu-badge">Graduated 2022</span>
+                  <h4 class="edu-name">Software Development</h4>
+                  <span class="edu-place">High School Diploma</span>
+                </div>
+              </li>
+              <li class="edu-item">
+                <span class="edu-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+                <div>
+                  <span class="edu-badge edu-badge--now"><span class="status-dot" aria-hidden="true"></span>Currently studying</span>
+                  <h4 class="edu-name">Cybersecurity</h4>
+                  <span class="edu-place">Pima Community College</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="btn-row">
+              <!-- ✏️ EDIT: put your CV in the main folder named cv.pdf -->
+              <a href="cv.pdf" class="btn btn-solid" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+                Download CV
+              </a>
+              <a href="#contact" class="btn btn-outline">Hire Me</a>
+            </div>
+          </div>
+
+          <!-- ✏️ EDIT: your personal details -->
+          <div class="info-card reveal" style="--delay: .15s">
+            <h3 class="info-card-title">Personal Info</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg></span>
+                <div><span class="info-label">Name</span><span class="info-value">ERIC NDAYISHIMIYE</span></div>
+              </li>
+              <li>
+                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+                <div><span class="info-label">Email</span><a class="info-value" href="mailto:ericndayishimiye1938@gmail.com">ericndayishimiye1938<wbr>@gmail.com</a></div>
+              </li>
+              <li>
+                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+                <div><span class="info-label">Phone</span><a class="info-value" href="tel:+15207030643">+1 (520) 703-0643</a></div>
+              </li>
+              <li>
+                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+                <div><span class="info-label">Location</span><span class="info-value">Tucson, AZ</span></div>
+              </li>
+              <li>
+                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg></span>
+                <div><span class="info-label">Experience</span><span class="info-value">1+ Year</span></div>
+              </li>
+              <li>
+                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg></span>
+                <div><span class="info-label">Freelance</span><span class="info-value"><span class="status-dot" aria-hidden="true"></span>Available</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ✏️ EDIT: your numbers -->
+        <ul class="stats">
+          <li class="stat-card reveal">
+            <span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg></span>
+            <div><strong>1+</strong><span>Year of Experience</span></div>
+          </li>
+          <li class="stat-card reveal" style="--delay: .1s">
+            <span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
+            <div><strong>80+</strong><span>Projects Completed</span></div>
+          </li>
+          <li class="stat-card reveal" style="--delay: .2s">
+            <span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="#i-smile"></use></svg></span>
+            <div><strong>50+</strong><span>Happy Clients</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICE ===================== -->
+    <section class="section" id="service">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Service</span>
+          <h2 class="section-title">What I Do For You</h2>
+          <p class="section-sub">From the first idea to the finished product, I offer everything you need to build a strong online presence.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></div>
+            <h3>Web Development</h3>
+            <p>Fast, secure and responsive websites built with clean, modern code that is easy to grow and maintain.</p>
+          </article>
+          <article class="service-card reveal" style="--delay: .1s">
+            <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg></div>
+            <h3>Web Design</h3>
+            <p>Beautiful, user-friendly layouts that reflect your brand and turn visitors into customers.</p>
+          </article>
+          <article class="service-card reveal" style="--delay: .2s">
+            <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg></div>
+            <h3>Graphic Design</h3>
+            <p>Logos, banners, flyers and social media graphics that help your brand stand out.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-camera"></use></svg></div>
+            <h3>Photography</h3>
+            <p>Professional photos of people, events and products that tell your story and look great online.</p>
+          </article>
+          <article class="service-card reveal" style="--delay: .1s">
+            <div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-video"></use></svg></div>
+            <h3>Videography</h3>
+            <p>Eye-catching videos for events, promotions and social media, from filming to the final edit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section class="section section--alt" id="portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">My Recent Work</h2>
+          <p class="section-sub">A selection of projects I have designed and built for clients and for myself.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="filter-btn" data-filter="graphic" aria-pressed="false">Graphic</button>
+        </div>
+
+        <!-- ✏️ EDIT: replace the images (images/project-1.svg ...) with screenshots of your work, and "#" with project links -->
+        <div class="work-grid">
+          <article class="work-card reveal" data-category="web">
+            <a class="work-thumb" href="#" aria-label="View project: Business Landing Page">
+              <img src="images/project-1.svg" alt="Business landing page design" loading="lazy">
+            </a>
+            <div class="work-body">
+              <div>
+                <span class="work-cat">Web Development</span>
+                <h3 class="work-title">Business Landing Page</h3>
+              </div>
+              <a class="work-link" href="#" aria-label="Open Business Landing Page"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="graphic" style="--delay: .1s">
+            <a class="work-thumb" href="images/work-tax-flyer.jpg" target="_blank" rel="noopener" aria-label="View project: Tax Service Flyer (opens full image)">
+              <img src="images/work-tax-flyer-thumb.jpg" alt="Flyer design for Tappen Tax Solutions LLC promoting professional tax services" width="720" height="740" loading="lazy" style="object-position: center top">
+            </a>
+            <div class="work-body">
+              <div>
+                <span class="work-cat">Graphic Design</span>
+                <h3 class="work-title">Tax Service Flyer</h3>
+              </div>
+              <a class="work-link" href="images/work-tax-flyer.jpg" target="_blank" rel="noopener" aria-label="Open Tax Service Flyer (full image)"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="web" style="--delay: .2s">
+            <a class="work-thumb" href="#" aria-label="View project: Online Store">
+              <img src="images/project-4.svg" alt="Online store website design" loading="lazy">
+            </a>
+            <div class="work-body">
+              <div>
+                <span class="work-cat">Web Development</span>
+                <h3 class="work-title">Online Store</h3>
+              </div>
+              <a class="work-link" href="#" aria-label="Open Online Store"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">My Skills</h2>
+          <p class="section-sub">The tools and technologies I use every day to design and build websites.</p>
+        </div>
+
+        <!-- ✏️ EDIT: your skills and levels (change both the number and --level) -->
+        <div class="skills reveal">
+          <div class="skills-grid">
+            <div class="skill">
+              <div class="skill-head"><span>HTML &amp; CSS</span><span>95%</span></div>
+              <div class="skill-bar"><span class="skill-fill" style="--level: 95%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>JavaScript</span><span>85%</span></div>
+              <div class="skill-bar"><span class="skill-fill" style="--level: 85%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>React</span><span>80%</span></div>
+              <div class="skill-bar"><span class="skill-fill" style="--level: 80%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>WordPress</span><span>75%</span></div>
+              <div class="skill-bar"><span class="skill-fill" style="--level: 75%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>Figma</span><span>90%</span></div>
+              <div class="skill-bar"><span class="skill-fill" style="--level: 90%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill-head"><span>Photoshop</span><span>80%</span></div>
+              <div class="skill-bar"><span class="skill-fill" style="--level: 80%"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section section--alt" id="contact">
+      <div class="container contact-grid">
+
+        <div class="contact-info reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Let's Work Together</h2>
+          <p>Have a project in mind or just want to say hello? Send me a message and I will get back to you as soon as possible.</p>
+
+          <!-- ✏️ EDIT: your contact details -->
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+              <div><span class="contact-label">Email</span><a href="mailto:ericndayishimiye1938@gmail.com">ericndayishimiye1938<wbr>@gmail.com</a></div>
+            </li>
+            <li>
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+              <div><span class="contact-label">Phone</span><a href="tel:+15207030643">+1 (520) 703-0643</a></div>
+            </li>
+            <li>
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+              <div><span class="contact-label">Location</span><span>Tucson, AZ</span></div>
+            </li>
+          </ul>
+
+          <!-- ✏️ EDIT: links to your social profiles -->
+          <ul class="social">
+            <li><a href="#" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a></li>
+            <li><a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a></li>
+            <li><a href="#" aria-label="Twitter"><svg class="icon" aria-hidden="true"><use href="#i-twitter"></use></svg></a></li>
+            <li><a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a></li>
+            <li><a href="#" aria-label="Dribbble"><svg class="icon" aria-hidden="true"><use href="#i-dribbble"></use></svg></a></li>
+          </ul>
+        </div>
+
+        <!-- ✏️ EDIT: connect the form to Formspree (messages go straight to your Gmail).
+             1. Sign up at https://formspree.io with ericndayishimiye1938@gmail.com
+             2. Click "New Form" and copy the form ID (the letters after /f/, e.g. "xyzabcd")
+             3. Replace YOUR_FORM_ID below with that ID and save.
+             Until then, the form opens the visitor's email app instead (uses data-email). -->
+        <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-email="ericndayishimiye1938@gmail.com" style="--delay: .15s">
+          <!-- Spam trap: hidden from people, bots fill it in and Formspree ignores them -->
+          <div class="visually-hidden" aria-hidden="true">
+            <label for="cf-gotcha">Leave this field empty</label>
+            <input id="cf-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="cf-name">Your Name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" placeholder="John Smith" required>
+            </div>
+            <div class="field">
+              <label for="cf-email">Your Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" placeholder="john@example.com" required>
+            </div>
+            <div class="field field--full">
+              <label for="cf-subject">Subject</label>
+              <input id="cf-subject" name="subject" type="text" placeholder="Project inquiry">
+            </div>
+            <div class="field field--full">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-solid">
+            Send Message
+            <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo logo--small">ERIC NDAYISHIMIYE</a>
+      <p class="copyright">&copy; <span id="year">2026</span> ERIC NDAYISHIMIYE. All rights reserved.</p>
+      <ul class="social social--small">
+        <li><a href="#" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a></li>
+        <li><a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a></li>
+        <li><a href="#" aria-label="Twitter"><svg class="icon" aria-hidden="true"><use href="#i-twitter"></use></svg></a></li>
+        <li><a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
