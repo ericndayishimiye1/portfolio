@@ -20,6 +20,12 @@ async function sendMessage(data) {
   }
 }
 
+// Link that opens the visitor's email app with their message already filled in
+function mailtoLink({ name, email, subject, message }) {
+  const body = `${message}\n\n${name}\n${email}`
+  return `mailto:${profile.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+}
+
 export default function ContactForm() {
   const [status, setStatus] = useState(null)
   const [sending, setSending] = useState(false)
@@ -44,8 +50,8 @@ export default function ContactForm() {
       form.reset()
     } else {
       setStatus({
-        isError: true,
-        text: 'Sorry, your message could not be sent. Please email me directly at ',
+        text: 'Sorry, your message could not be sent from here. ',
+        mailto: mailtoLink({ name, subject, email: text(data, 'email'), message: text(data, 'message') }),
       })
     }
   }
@@ -82,9 +88,9 @@ export default function ContactForm() {
         <Icon name="send" />
       </button>
 
-      <p className={status?.isError ? 'form-status is-error' : 'form-status'} role="status" aria-live="polite">
+      <p className={status?.mailto ? 'form-status is-error' : 'form-status'} role="status" aria-live="polite">
         {status?.text}
-        {status?.isError && <><a href={`mailto:${profile.email}`}>{profile.email}</a>.</>}
+        {status?.mailto && <><a href={status.mailto}>Send it with your email app instead</a>.</>}
       </p>
     </Reveal>
   )
