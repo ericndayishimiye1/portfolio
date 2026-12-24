@@ -22,12 +22,10 @@ export const profile = {
   cv: 'cv.pdf', // put your CV in the public folder, named cv.pdf
 }
 
-/* Contact form (Formspree sends the messages straight to your Gmail).
-   1. Sign up at https://formspree.io with your email address
-   2. Click "New Form" and copy the form ID (the letters after /f/, e.g. "xyzabcd")
-   3. Paste it between the quotes below and save.
-   While it is empty, the form opens the visitor's email app instead. */
-export const formspreeId = ''
+/* Contact form: FormSubmit (https://formsubmit.co) emails the messages to this address.
+   After changing it, send yourself a message from the live site and click the
+   confirmation link FormSubmit emails you. Messages only arrive after that. */
+export const contactFormEmail = profile.email
 
 export const navItems = [
   { id: 'home', label: 'Home' },

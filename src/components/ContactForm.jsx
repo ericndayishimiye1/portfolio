@@ -1,29 +1,22 @@
 import { useState } from 'react'
-import { formspreeId, profile } from '../data/site.js'
+import { contactFormEmail, profile } from '../data/site.js'
 import Icon from './Icon.jsx'
 import Reveal from './Reveal.jsx'
 
 const text = (data, field) => String(data.get(field) ?? '').trim()
 
-function openEmailApp({ name, email, subject, message }) {
-  const body = `${message}\n\n${name}\n${email}`
-  window.location.href =
-    `mailto:${profile.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
-}
-
-// Returns { ok, reason }; reason is Formspree's own explanation, if it gave one
-async function sendToFormspree(data) {
+// Resolves to true only if FormSubmit confirms that it accepted the message
+async function sendMessage(data) {
   try {
-    const response = await fetch(`https://formspree.io/f/${formspreeId}`, {
+    const response = await fetch(`https://formsubmit.co/ajax/${contactFormEmail}`, {
       method: 'POST',
       body: data,
       headers: { Accept: 'application/json' },
     })
-    if (response.ok) return { ok: true }
     const json = await response.json()
-    return { ok: false, reason: json.errors?.map((error) => error.message).join(', ') }
+    return response.ok && String(json.success) === 'true'
   } catch {
-    return { ok: false }
+    return false
   }
 }
 
@@ -39,36 +32,30 @@ export default function ContactForm() {
     const name = text(data, 'name')
     const subject = text(data, 'subject') || `New message from ${name}`
 
-    if (!formspreeId) {
-      openEmailApp({ name, subject, email: text(data, 'email'), message: text(data, 'message') })
-      setStatus({ text: 'Thank you! Your email app is opening with your message ready to send.' })
-      form.reset()
-      return
-    }
-
     data.set('_subject', subject)
+    data.set('_template', 'table')
     setSending(true)
     setStatus({ text: 'Sending your message...' })
-    const { ok, reason } = await sendToFormspree(data)
+    const sent = await sendMessage(data)
     setSending(false)
 
-    if (ok) {
+    if (sent) {
       setStatus({ text: "Thank you! Your message has been sent. I'll get back to you soon." })
       form.reset()
     } else {
       setStatus({
         isError: true,
-        text: `Sorry, your message could not be sent${reason ? ` (${reason})` : ''}. Please email me directly at `,
+        text: 'Sorry, your message could not be sent. Please email me directly at ',
       })
     }
   }
 
   return (
     <Reveal as="form" className="contact-form" delay={0.15} onSubmit={handleSubmit}>
-      {/* Spam trap: hidden from people, bots fill it in and Formspree ignores them */}
+      {/* Spam trap: hidden from people, bots fill it in and FormSubmit ignores them */}
       <div className="visually-hidden" aria-hidden="true">
         <label htmlFor="cf-gotcha">Leave this field empty</label>
-        <input id="cf-gotcha" name="_gotcha" type="text" tabIndex={-1} autoComplete="off" />
+        <input id="cf-gotcha" name="_honey" type="text" tabIndex={-1} autoComplete="off" />
       </div>
 
       <div className="form-grid">
