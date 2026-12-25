@@ -911,6 +911,11 @@ a.info-value:hover {
   color: var(--bg);
 }
 
+.work-empty {
+  text-align: center;
+  color: var(--muted);
+}
+
 .work-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

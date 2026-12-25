@@ -85,6 +85,8 @@ export const projectFilters = [
   { id: 'all', label: 'All' },
   { id: 'web', label: 'Web' },
   { id: 'graphic', label: 'Graphic' },
+  { id: 'images', label: 'Images' },
+  { id: 'videos', label: 'Videos' },
 ]
 
 // category must match one of the filter ids above.
@@ -116,6 +118,16 @@ export const projects = [
     image: 'images/project-4.svg',
     alt: 'Online store website design',
     link: '#',
+  },
+  {
+    title: 'Soccer Training',
+    category: 'images',
+    categoryLabel: 'Photography',
+    image: 'images/work-soccer-thumb.jpg',
+    alt: 'Two soccer balls and a pair of cleats on the grass, with players walking in the background',
+    imagePosition: 'center 68%',
+    link: 'images/work-soccer.jpg',
+    newTab: true,
   },
 ]
 

@@ -38,7 +38,7 @@ export default function Portfolio() {
           A selection of projects I have designed and built for clients and for myself.
         </SectionHead>
 
-        <Reveal className="filter-bar" role="group" aria-label="Filter projects">
+        <Reveal className="filter-bar" role="group" aria-label="Filter projects" show={chosenFilter !== null}>
           {projectFilters.map(({ id, label }) => (
             <button
               key={id}
@@ -65,6 +65,11 @@ export default function Portfolio() {
             />
           ))}
         </div>
+        {visible.length === 0 && (
+          <p className="work-empty" role="status">
+            New work is coming soon.
+          </p>
+        )}
       </div>
     </section>
   )
