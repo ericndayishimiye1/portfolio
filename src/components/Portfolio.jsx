@@ -45,7 +45,8 @@ export default function Portfolio() {
               type="button"
               className={id === filter ? 'filter-btn is-active' : 'filter-btn'}
               aria-pressed={id === filter}
-              onClick={() => setChosenFilter(id)}
+              // choosing the active filter again shows everything
+              onClick={() => setChosenFilter(id === filter ? 'all' : id)}
             >
               {label}
             </button>

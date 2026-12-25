@@ -82,7 +82,6 @@ export const services = [
 ]
 
 export const projectFilters = [
-  { id: 'all', label: 'All' },
   { id: 'web', label: 'Web' },
   { id: 'graphic', label: 'Graphic' },
   { id: 'images', label: 'Images' },
